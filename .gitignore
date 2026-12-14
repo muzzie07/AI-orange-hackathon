@@ -1,0 +1,16 @@
+# Never commit data or outputs
+*.csv
+*.csv.gz
+*.gz
+*.parquet
+*.xlsx
+cx-work/
+outputs/
+submissions/
+# Python / env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
